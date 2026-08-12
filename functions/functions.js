@@ -79,11 +79,97 @@
 
 
 // find greatest of 6 using arrow function
-let result=(l,m,n,o,p,q)=> (l>m & l>n & l>o & l>p & l>q) ? l:(m>n & m>o & m>p & m>q) ? m: ( n>o & n>p & n>q) ? n: (o>p & o>q) ? o: (p>q) ? p: q;
-console.log(result(10,100,30,40,80,60)); 
+// let result=(l,m,n,o,p,q)=> (l>m & l>n & l>o & l>p & l>q) ? l:(m>n & m>o & m>p & m>q) ? m: ( n>o & n>p & n>q) ? n: (o>p & o>q) ? o: (p>q) ? p: q;
+// console.log(result(10,100,30,40,80,60)); 
 
 
 // find square of a number using arrow function
-let square=(s)=> console.log(s**2);
-square(5)
+// let square=(s)=> console.log(s**2);
+// square(15);
 
+
+
+// callback function-----> a function which is passed as an argument to another function is know as callback function
+// function print(name, fun){
+//     console.log(name);
+//     fun();
+// }
+// function greet(){
+//     console.log("welcome to the party👋");
+// }
+// print("aruna", greet)
+
+
+// create a calculator 
+// function calci(num1, num2, task,task1,task2,task3,task4){
+//     task(num1,num2);
+//     task1(num1,num2);
+//     task2(num1,num2);
+//     task3(num1,num2);
+//     task4(num1,num2);
+// }
+// function add(a,b){
+//     console.log(a+b);
+// }
+// function sub(a,b){
+//     console.log(a-b);
+// }
+// function mul(a,b){
+//     console.log(a*b);
+// }
+// function div(a,b){
+//     console.log(a/b);
+// }
+// function pow(a,b){
+//     console.log(a**b);
+// }
+// calci(30,20,add,sub,mul,div,pow);
+
+
+// higher order function-----> a function which is accepts another function  as an parameter to is know as higher order function.
+// function main(callback){
+//     console.log(" i am main ");
+//     callback()
+// }
+// function print(){
+//     console.log("i am callback");
+// }
+// main(print)
+
+// orrrrr
+
+// function main(callback){
+//     console.log("i am main");
+//     callback()
+// }
+// main(function print(){
+//     console.log("i am callback function");
+// })
+
+// cafe order mechanism
+function order(name,nonveg,takeaway){
+    console.log("welcome to dhaba",name);
+    // nonveg(takeaway)
+    nonveg(takeaway)
+}
+function nonveg(task){
+    console.log("........");
+    console.log("your order is getting ready🍗");
+    console.log("........");
+    console.log("your order is ready, enjoy🍴");
+    task()
+}
+function veg(){
+    console.log("........");
+    console.log("your order is getting ready🫛 🥕🍠");
+    console.log("........");
+    console.log("your order is ready, enjoy😋");
+}
+function takeaway(){
+    console.log("your order is ready to take away🚗👉");
+    
+}
+order("Aruna",nonveg,takeaway)
+
+// usecase of hof and callback function
+// it can be asynchronously 
