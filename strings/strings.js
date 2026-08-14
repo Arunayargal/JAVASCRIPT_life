@@ -175,20 +175,20 @@ let val= "welcome to javascript life";
 
 // ! Q). check whether the 1st character and last character are same.
 
-// console.log(val.);
+console.log(val.at(0) && val.at(-1));
 
 // ! Q). count how many 'a' is available in string.
-// let count=0;
-// let character="a";
-// for (let i of val){
-//     if (i==character){
-//         count++;
-//     }
-// }
-// console.log(count);
+let count=0;
+let character="a";
+for (let i of val){
+    if (i==character){
+        count++;
+    }
+}
+console.log(count);
 
 // ^ Q). replace space with backslash.
-// console.log(val.replaceAll(" ", "\\" ));
+console.log(val.replaceAll(" ", "\\" ));
 
 // ~ Q). find the middle character of the string.
 console.log(val.length);
@@ -199,7 +199,5 @@ console.log(val.slice(val.length/2,val.length/2+1));
 console.log(val.at(0).toUpperCase()+val.slice(1) );
 
 
-
 // * Q). swap the 1st and last character.
-console.log(val.slice(13,14));
-
+console.log(val.at(-1)+val.slice(1,-1)+val[0]);
