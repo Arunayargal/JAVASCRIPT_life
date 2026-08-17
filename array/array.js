@@ -18,7 +18,7 @@
 // let array1=new Array(5)             //~--> if we pass only 1 value in array then it will be considered as the length of the array
 // console.log(array1);
 
-//! simple array with length and accessing the element from an array
+// //! simple array with length and accessing the element from an array
 // let arr2=[1,5,9,"pinky",45,true]
 // console.log(arr2);
 // console.log(arr2.length);
@@ -32,7 +32,7 @@
 // console.log(arr3);
 
 // ~ array methods
-//! static method
+// //! static method
 // & 1. Array.from()                    
 // & 2. Array.isArray()
 // &3. Array.of()
@@ -64,9 +64,9 @@
 // let d1=Array.of(5)          //~--> if we pass only 1 value in array then it will not be considered as the length of the array instead of that it will considere it as an item
 // console.log(d1);
 
-//! instance method
+// //! instance method
 // *1. push----> add element/item to the last
-let arr4= ["aruna",5,6,8,6,"hieee"]
+// let arr4= ["aruna",5,6,8,6,"hieee"]
 // arr4.push("byeee")
 // console.log(arr4);
 
@@ -91,7 +91,7 @@ let arr4= ["aruna",5,6,8,6,"hieee"]
 // let newArray= arr4.slice(10,2)                  //~ if the s.i> e.i then it will give the o/p as empty string
 // console.log(newArray);
 
-// *6.splice()----> array.splice(s.i, deletecount,item1,item2....),,,,,,, it will modify the original array it will not create new array
+// *6.splice()----> array.splice(s.i, deletecount,item1,item2....),,,,,,, it will modify the original array
 // let ar1=[1,5,6,4,6,2,7];
 // let deletedData=ar1.splice(2,3)
 // console.log(deletedData);
@@ -121,17 +121,17 @@ let arr4= ["aruna",5,6,8,6,"hieee"]
 // console.log(typeof newData);
 
 
-//*10. indexof()
+// //*10. indexof()
 // console.log(ar1.indexOf(2));
 // console.log(ar1.indexOf(2,7));
 // *11.lastindexof()
 // console.log(ar1.lastIndexOf(6,1));
 // console.log(ar1.lastIndexOf(6));
 
-// *12.includes()
+// //*12.includes()
 // console.log(ar1.includes(25,2));
 
-//*entries()----> it will give normal array to object,,,,it will give both keys and values
+//*13. entries()----> it will give normal array to object,,,,it will give both keys and values
 // console.log(ar1.entries());
 
 // for (let i of ar1){
@@ -142,17 +142,17 @@ let arr4= ["aruna",5,6,8,6,"hieee"]
 //     console.log(data);
 // }  
 
-// *values()----> only give values
+// *14. values()----> only give values
 // for (let data of ar1.values()){
 //     console.log(data); 
 // }
 
-// * keys()
+// *15. keys()
 // for (let data of ar1.keys()){
 //     console.log(data); 
 // }
 
-// * sort()
+// *16.  sort()
 // let ar1=[1,5,6,4,2,7,9,3,45,25];
 // let colors=['red','pink','blue','black','hotpink','megenta'];
 // console.log(colors.sort());
@@ -160,17 +160,39 @@ let arr4= ["aruna",5,6,8,6,"hieee"]
 
 
 // ^ sort for numbers
-let ar1=[1,5,6,4,2,7,-9,3,45,-25];
+// let ar1=[1,5,6,4,2,7,-9,3,45,-25];
 // console.log(ar1.sort((a,b) => a-b));
 
-// *find()----> only searches for 1st occurance
-console.log(ar1.find((num)=> num>2));
+// *17. find()----> only searches for 1st occurance
+// console.log(ar1.find((num)=> num>2));
 
 
+// ! assignment
 //&1.  sort a num in descending order
+let num=[1,5,6,4,9,14,12,3]
+console.log(num.sort((a,b) => b-a));
+
 //&2. find the largest num using sort
+// console.log(num.sort((a,b)=> a-b));
+
 //&3. reverse the string 
+let num1=['aruna','ankita','aish','pinky']
+console.log(num1.reverse());
+
 //&4. convert a string into array
+let num2='arunayargal'
+console.log(num2.split());
+console.log(typeof num2.split());
+
+
 //&5. convert a array into string
+console.log( num1.join());
+console.log(typeof num1.join());
+
 //&6. count the vowels in the string
+let name='arunayargal';
+let vowels=['a','e','i','o','u'];
+console.log(name.split('').filter(ch => vowels.includes(ch)).length);
+
 //&7. remove duplicates from the array
+let n=[1,5,2,1,4,6,2,5];
