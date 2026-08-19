@@ -1,18 +1,47 @@
 //~ object---> programatical representation of real world entity.
 //~ data will be stored in key value pairs.
-
+//~ performing crud operation is easy compared to array
+//~ difference between function and method
+//~ method----> a function which is written inside a object.
 
 //& craeting an object
 let person={
-    name: "aruna",
+    "frist name" : "aruna",
     age:22,
-    gender: "female"
+    gender: "female",
+    mail: "arunayargal8@gmail.com",
+    "*":"pinky",
+    "455" : "dinku",
+    skills: ["html", "css","javascript"],
+    print: function(){
+        console.log("hello i am method(function inside a object)");
+        return 1
+    },
+    adress:{
+        pincode: 585101,
+        houseno: 14562
+    },
 }
 console.log(person);
 console.log(person.name);
-console.log(person.age);
+console.log(person.mail);
+console.log(person["gender"]);
+console.log(person["frist name"]);
+console.log(person["*"]);
+console.log(person[455]);
+console.log(person.skills[2]);
+person.print()
+console.log(person.adress.pincode);
+person["print"]()
+console.log(person["adress"]["pincode"]);
 
 
-//! 1. given a marks of a student in an array, find students who scored 60 or more than that, then add 5 bonus marks to each selected students.
-//! 2. create a array of prices select a price greater than 500 and give each selected product 100 rs. discount, and find the total billing amount.
-//! 3. for min and max also.
+//~ methods of object.
+//& 1. Object.keys(obj_reference/obj_name)
+console.log(Object.keys(person));
+
+
+//& 2. Object.values(obj_reference/obj_name)
+console.log(Object.values(person));
+
+//~ 
