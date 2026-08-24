@@ -1,0 +1,13 @@
+{
+    "name": "aruna",
+    "age":21,
+    "isstudent": false,
+    "skills":["js","html","css"],
+    "address":{
+        "street":"123hwesg",
+        "pincode": 585101,
+        "city":"pune"
+    },
+    "flag": null
+}
+
