@@ -1,6 +1,6 @@
 //! json is in the form of "key" : "value" pair
 //! difference between object and json
-//! object cann't understandable by all the servers and heavier in the weight
+//! object cann't understandable by all the servers/system and heavier in the weight
 //~ json is way to showcase the data and is less weight compared to object.     -----> in json double quotes are mandatory.
 
 // let jsondata={
@@ -8,7 +8,7 @@
 //     "age":21,
 //     "isstudent": false,
 //     "flag": null,
-// "flag1": undefined,             //~not acceptable
+// "flag1": undefined,             //~ undefined, function and date method are not acceptable in json.
 //     "skills":["js","html","css"],
 //     "address":{
 //         "street":"123hwesg",
