@@ -34,14 +34,3 @@ person.print()
 console.log(person.adress.pincode);
 person["print"]()
 console.log(person["adress"]["pincode"]);
-
-
-//~ methods of object.
-//& 1. Object.keys(obj_reference/obj_name)
-console.log(Object.keys(person));
-
-
-//& 2. Object.values(obj_reference/obj_name)
-console.log(Object.values(person));
-
-//~ 

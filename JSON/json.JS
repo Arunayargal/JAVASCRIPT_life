@@ -8,7 +8,7 @@
 //     "age":21,
 //     "isstudent": false,
 //     "flag": null,
-//     // "flag1": undefined,             //~not acceptable
+// "flag1": undefined,             //~not acceptable
 //     "skills":["js","html","css"],
 //     "address":{
 //         "street":"123hwesg",
