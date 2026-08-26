@@ -14,3 +14,10 @@ let Fectingdata=fetch("https://fakestoreapi.com/products")
 }).then((data)=> {
     console.log(data);
 })
+
+let Fectchdata=fetch("https://fakestoreapi.com/users")
+.then((resp) => {
+    return resp.json();
+}).then((data)=> {
+    console.log(data);
+})
