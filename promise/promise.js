@@ -58,24 +58,31 @@
 // console.log(typeof finaldata);
 
 //! async
-// async function Fectingdata() {
-//     let data = await fetch("https://fakestoreapi.com/products");
-//     let finaldata=await data.json();
-//     console.log(finaldata);
-// }
-// Fectingdata()
+async function Fectingdata() {
+    let data = await fetch("https://fakestoreapi.com/products");
+    let finaldata=await data.json();
+    console.log(finaldata);
+    // finaldata.map((items)=> console.log(items.id))
+    // finaldata.map((items)=>{
+    //     let {id,title,rating}=finaldata
+    //     console.log(id,title);
+    // })
+    finaldata.map(({id,title,rating})=>{
+        console.log(id,title,rating);
+    })
+}
+Fectingdata()
 
 
 //& try (if we want to try all the execution part) and catch block
-async function Fectingdata() {
-    try{
-        let data = await fetch("https://kestoreapi.com/users");
-        let finaldata=await data.json();
-        console.log(finaldata);
-    }catch(err){
-        console.log(err.message);
-        // console.log("something went wrong....");
-        
-    }
-}
-Fectingdata()
+// async function Fectingdata() {
+//     try{
+//         let data = await fetch("https://kestoreapi.com/users");
+//         let finaldata=await data.json();
+//         console.log(finaldata);
+//     }catch(err){
+//         console.log(err.message);
+//         // console.log("something went wrong....");
+//     }
+// }
+// Fectingdata()
