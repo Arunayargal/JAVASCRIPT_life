@@ -2,6 +2,8 @@
 //& fetch is a inbuilt keyword used to access , delete or update the data.
 //& by default method is get.
 //& for handling the promise there must be a promise to handle the promise we use fetch method.
+// & why fetch returns the promise ???  --->
+//  whenever we are accessing the data we dont no the how much time the task will be so that's why fetch will return promise
 //& 2 ways to handle promise.      1. tradition    2. modern.
 
 //~ 3 traditional ways to handle promise ---> then(non readable data and it will check the succes state), catch(it will always check the rejection state), finally
@@ -9,7 +11,7 @@
 //! task----->  api-----https://fakestoreapi.com/users
 //! json----> 
 
-//& then()
+//& then()-----> hof 
 // let Fectingdata=fetch("https://fakestoreapi.com/products")
 // .then((resp) => {
 //     return resp.json();
